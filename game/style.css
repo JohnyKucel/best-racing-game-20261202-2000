@@ -1,0 +1,26 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #0c1220;
+  color: #dfe6f2;
+  font-family: "Segoe UI", Verdana, sans-serif;
+}
+#wrap {
+  width: 1280px;
+  margin: 0 auto;
+  padding-top: 8px;
+}
+#game {
+  display: block;
+  width: 1280px;
+  height: 900px;
+  background: #2e7d32;
+  border-radius: 10px;
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.55);
+}
+#hint {
+  text-align: center;
+  font-size: 13px;
+  color: #8fa0b8;
+  margin: 8px 0 0;
+}
